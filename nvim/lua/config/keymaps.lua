@@ -6,21 +6,25 @@ local function bookmark(lhs, relative_path)
   end, { silent = true, desc = "Edit " .. relative_path })
 end
 
-bookmark('ski', '.config/opencode/skills/README.md')
 bookmark('kmp', '.config/nvim/lua/config/keymaps.lua')
-bookmark('aoc', '.config/opencode/service.json')
-bookmark('acl', '.claude/settings.json')
+bookmark('ocs', '.config/opencode/skills/README.md')
+bookmark('ocj', '.config/opencode/service.json')
+bookmark('cls', '.claude/settings.json')
+
 bookmark('bji', 'InitJIH/README.md')
 bookmark('adh', 'HomepageJIH/_quarto.yml')
-bookmark('ape', 'HomepageJIH/nonpublic/jobb/peda/abcq.qmd')
+bookmark('ped', 'HomepageJIH/nonpublic/jobb/peda/abcq.qmd')
+
 bookmark('amu', 'Intweb/Musikk/_quarto.yml')
 bookmark('aba', 'Intweb/Bacheloroppgaven/_quarto.yml')
 bookmark('asn', 'Intweb/Skolenokkelen/_quarto.yml')
+
 bookmark('agh', 'Research/Covid19/github.qmd')
 bookmark('apm', 'Research/Pandmakro/_quarto.yml')
 bookmark('agp', 'Research/AgentRS/Pandmakro/README.md')
 bookmark('aco', 'Research/Covid19/_quarto.yml')
 bookmark('amd', 'Research/ManifoldDestiny/_quarto.yml')
+
 bookmark('arr', 'Teaching/ReproducibleResearchAI/_quarto.yml')
 bookmark('agr', 'Teaching/AgentTA/ReproducibleResearchAI/_quarto.yml')
 bookmark('ait', 'Teaching/SFB12614InternationalFinance/_quarto.yml')
@@ -33,7 +37,6 @@ bookmark('asu', 'Teaching/OEKA201ProgrammingWebPage/submitted/submgh.sh')
 bookmark('apa', 'Teaching/OEKA201/OEKA201AssignmentABCDEF/README.md')
 bookmark('apt', 'Teaching/OEKA201/OEKA201SandboxJIH/README.md')
 bookmark('aps', 'Teaching/OEKA201/OEKA201SandboxABC/')
-bookmark('tfi', 'Teaching/SFB30820Finansteori/_quarto.yml')
 
 -- Quarto --------------------------------------------------------------------
 -- Keep setup in the Quarto plugin configuration if it is already configured there.
@@ -107,5 +110,3 @@ map("n", "<leader>r", function()
   vim.cmd.source(vim.env.MYVIMRC)
   vim.notify("Config reloaded")
 end, { desc = "Reload Neovim config" })
-
-# abc
