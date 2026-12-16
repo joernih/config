@@ -1,25 +1,4 @@
 local map = vim.keymap.set
-
--- Project bookmarks ---------------------------------------------------------
--- Use a function so filenames are safely escaped, including spaces.
-local function bookmark(lhs, relative_path)
-  map("n", lhs, function()
-    local path = vim.fn.getcwd() .. "/" .. relative_path
-    vim.cmd.edit(vim.fn.fnameescape(path))
-  end, { silent = true, desc = "Edit " .. relative_path })
-end
-
-bookmark("var", "_variables.yml")
-bookmark("rdm", "README.md")
-
-
----vim.api.nvim_set_keymap('n', '<leader>sc', ":lua require'sc-im'.open_in_scim()<CR>", { noremap = true, silent = true })
----vim.api.nvim_set_keymap('t', '<leader>x', [[<C-\><C-n>:lua require('sc-im').close()<CR>]],
---  { noremap = true, silent = true })
-
-
-
-
 local function bookmark(lhs, relative_path)
   map("n", lhs, function()
     local path = vim.fn.expand("~/" .. relative_path)
@@ -27,26 +6,23 @@ local function bookmark(lhs, relative_path)
   end, { silent = true, desc = "Edit " .. relative_path })
 end
 
-bookmark('agh', 'Research/Covid19/github.qmd')
 bookmark('ski', '.config/opencode/skills/README.md')
 bookmark('kmp', '.config/nvim/lua/config/keymaps.lua')
 bookmark('aoc', '.config/opencode/service.json')
 bookmark('acl', '.claude/settings.json')
 bookmark('bji', 'InitJIH/README.md')
 bookmark('adh', 'HomepageJIH/_quarto.yml')
-
+bookmark('ape', 'HomepageJIH/nonpublic/jobb/peda/abcq.qmd')
 bookmark('amu', 'Intweb/Musikk/_quarto.yml')
 bookmark('aba', 'Intweb/Bacheloroppgaven/_quarto.yml')
 bookmark('asn', 'Intweb/Skolenokkelen/_quarto.yml')
+bookmark('agh', 'Research/Covid19/github.qmd')
 bookmark('apm', 'Research/Pandmakro/_quarto.yml')
 bookmark('agp', 'Research/AgentRS/Pandmakro/README.md')
 bookmark('aco', 'Research/Covid19/_quarto.yml')
 bookmark('amd', 'Research/ManifoldDestiny/_quarto.yml')
-
 bookmark('arr', 'Teaching/ReproducibleResearchAI/_quarto.yml')
 bookmark('agr', 'Teaching/AgentTA/ReproducibleResearchAI/_quarto.yml')
-
-
 bookmark('ait', 'Teaching/SFB12614InternationalFinance/_quarto.yml')
 bookmark('afi', 'Teaching/SFB30820Finansteori/_quarto.yml')
 bookmark('abm', 'Teaching/SFB10916Makrooekonomi/_quarto.yml')
