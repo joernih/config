@@ -107,3 +107,5 @@ map("n", "<leader>r", function()
   vim.cmd.source(vim.env.MYVIMRC)
   vim.notify("Config reloaded")
 end, { desc = "Reload Neovim config" })
+
+# abc
