@@ -7,8 +7,9 @@ local function bookmark(lhs, relative_path)
 end
 
 bookmark('kmp', '.config/nvim/lua/config/keymaps.lua')
+
 bookmark('ocs', '.config/opencode/skills/README.md')
-bookmark('ocj', '.config/opencode/service.json')
+bookmark('occ', '.config/opencode/opencode.json')
 bookmark('cls', '.claude/settings.json')
 
 bookmark('bji', 'InitJIH/README.md')
