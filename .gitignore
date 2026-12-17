@@ -1,0 +1,10 @@
+*
+
+!nvim/
+!nvim/**
+
+!R/
+!R/**
+
+# (Optional) Track the .gitignore file itself
+!.gitignore
