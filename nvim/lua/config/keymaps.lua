@@ -8,8 +8,9 @@ end
 
 bookmark('kmp', '.config/nvim/lua/config/keymaps.lua')
 
-bookmark('ocs', '.config/opencode/skills/README.md')
+bookmark('con', '.config/README.md')
 bookmark('occ', '.config/opencode/opencode.json')
+bookmark('ocs', '.config/opencode/skills/README.md')
 bookmark('cls', '.claude/settings.json')
 
 bookmark('bji', 'InitJIH/README.md')
