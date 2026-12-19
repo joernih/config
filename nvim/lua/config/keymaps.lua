@@ -6,6 +6,8 @@ local function bookmark(lhs, relative_path)
   end, { silent = true, desc = "Edit " .. relative_path })
 end
 
+bookmark('rdm', '.README.md')
+
 bookmark('kmp', '.config/nvim/lua/config/keymaps.lua')
 
 bookmark('con', '.config/README.md')
@@ -39,6 +41,8 @@ bookmark('asu', 'Teaching/OEKA201ProgrammingWebPage/submitted/submgh.sh')
 bookmark('apa', 'Teaching/OEKA201/OEKA201AssignmentABCDEF/README.md')
 bookmark('apt', 'Teaching/OEKA201/OEKA201SandboxJIH/README.md')
 bookmark('aps', 'Teaching/OEKA201/OEKA201SandboxABC/')
+
+
 
 -- Quarto --------------------------------------------------------------------
 -- Keep setup in the Quarto plugin configuration if it is already configured there.
