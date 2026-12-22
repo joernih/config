@@ -1,3 +1,23 @@
+vim.keymap.set("n", "<leader>tn", "<cmd>tab split<CR>",
+  { desc = "Open current file in new tab" })
+
+vim.keymap.set("n", "<leader>tr", "<cmd>restart<CR>",
+  { desc = "Restart Neovim" })
+
+vim.keymap.set("n", "<leader>tt", "<cmd>tabnew | terminal<CR>",
+  { desc = "Terminal in new tab" })
+
+
+vim.keymap.set("n", "<leader>tb", "<cmd>tabnew<CR>",
+  { desc = "Open blank tab" })
+
+
+
+
+
+
+
+
 local map = vim.keymap.set
 local function bookmark(lhs, relative_path)
   map("n", lhs, function()
@@ -19,6 +39,7 @@ bookmark('bji', 'InitJIH/README.md')
 bookmark('adh', 'HomepageJIH/_quarto.yml')
 bookmark('ped', 'HomepageJIH/nonpublic/jobb/peda/abcq.qmd')
 
+bookmark('abc', 'Intweb/Abc/_quarto.yml')
 bookmark('amu', 'Intweb/Musikk/_quarto.yml')
 bookmark('aba', 'Intweb/Bacheloroppgaven/_quarto.yml')
 bookmark('asn', 'Intweb/Skolenokkelen/_quarto.yml')
@@ -43,6 +64,19 @@ bookmark('apt', 'Teaching/OEKA201/OEKA201SandboxJIH/README.md')
 bookmark('aps', 'Teaching/OEKA201/OEKA201SandboxABC/')
 
 
+local map = vim.keymap.set
+
+-- Project bookmarks ---------------------------------------------------------
+-- Use a function so filenames are safely escaped, including spaces.
+local function bookmark(lhs, relative_path)
+  map("n", lhs, function()
+    local path = vim.fn.getcwd() .. "/" .. relative_path
+    vim.cmd.edit(vim.fn.fnameescape(path))
+  end, { silent = true, desc = "Edit " .. relative_path })
+end
+
+bookmark("var", "_variables.yml")
+bookmark("rdm", "README.md")
 
 
 
