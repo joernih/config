@@ -1,4 +1,4 @@
-vim.keymap.set("n", "<leader>e", function()
+vim.keymap.set("n", "<leader>tf", function()
   local root = vim.fs.root(0, ".git") or vim.fn.getcwd()
   local tmp = vim.fn.tempname()
 

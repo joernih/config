@@ -6,5 +6,7 @@
 !R/
 !R/**
 
+!Abc/
+
 # (Optional) Track the .gitignore file itself
 !.gitignore
