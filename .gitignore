@@ -11,3 +11,5 @@
 
 # (Optional) Track the .gitignore file itself
 !.gitignore
+
+!mimeapps.list
