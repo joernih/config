@@ -1,3 +1,43 @@
+vim.keymap.set("n", "<leader>e", function()
+  local root = vim.fs.root(0, ".git") or vim.fn.getcwd()
+  local tmp = vim.fn.tempname()
+
+  vim.cmd.tabnew()
+  local buf = vim.api.nvim_get_current_buf()
+
+  vim.fn.jobstart({
+    "flea", "--tui", "--chooser-file", tmp, root,
+  }, {
+    term = true,
+    on_exit = function(_, code)
+      vim.schedule(function()
+        vim.api.nvim_buf_delete(buf, { force = true })
+
+        if code == 0 and vim.fn.filereadable(tmp) == 1 then
+          for _, file in ipairs(vim.fn.readfile(tmp)) do
+            vim.cmd.edit(vim.fn.fnameescape(file))
+          end
+        end
+
+        vim.fn.delete(tmp)
+      end)
+    end,
+  })
+
+  vim.cmd.startinsert()
+end, { desc = "Flea file explorer" })
+
+
+
+
+
+
+
+
+
+
+
+
 vim.keymap.set("n", "<leader>tn", "<cmd>tab split<CR>",
   { desc = "Open current file in new tab" })
 
@@ -7,14 +47,16 @@ vim.keymap.set("n", "<leader>tr", "<cmd>restart<CR>",
 vim.keymap.set("n", "<leader>tt", "<cmd>tabnew | terminal<CR>",
   { desc = "Terminal in new tab" })
 
+vim.keymap.set("n", "<leader>tb", "<cmd>tabnew<CR>",
+  { desc = "Open blank tab" })
 
 vim.keymap.set("n", "<leader>tb", "<cmd>tabnew<CR>",
   { desc = "Open blank tab" })
 
-
-
-
-
+vim.keymap.set("n", "<leader>ti", function()
+  local root = vim.fs.root(0, ".git") or vim.fn.getcwd()
+  vim.cmd.tabedit(vim.fn.fnameescape(root .. "/.gitignore"))
+end, { desc = "Open project .gitignore" })
 
 
 
@@ -27,7 +69,6 @@ local function bookmark(lhs, relative_path)
 end
 
 bookmark('rdm', '.README.md')
-
 bookmark('kmp', '.config/nvim/lua/config/keymaps.lua')
 
 bookmark('con', '.config/README.md')
@@ -35,6 +76,8 @@ bookmark('occ', '.config/opencode/opencode.json')
 bookmark('ocs', '.config/opencode/skills/README.md')
 bookmark('cls', '.claude/settings.json')
 
+bookmark('bs1', 'InitJIH/alias.sh')
+bookmark('bs2', 'InitJIH/functions.sh')
 bookmark('bji', 'InitJIH/README.md')
 bookmark('adh', 'HomepageJIH/_quarto.yml')
 bookmark('ped', 'HomepageJIH/nonpublic/jobb/peda/abcq.qmd')
