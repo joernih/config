@@ -13,8 +13,5 @@
 !.gitignore
 
 !mimeapps.list
-
-
-alias.sh
-functions.sh
-mimeapps.list
+!alias.sh
+!functions.sh
