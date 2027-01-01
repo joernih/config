@@ -15,3 +15,10 @@
 !mimeapps.list
 !alias.sh
 !functions.sh
+
+
+!nvim/
+!nvim/**
+
+!opencode/
+!opencode/**
