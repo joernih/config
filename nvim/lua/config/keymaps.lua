@@ -27,17 +27,6 @@ vim.keymap.set("n", "<leader>tf", function()
   vim.cmd.startinsert()
 end, { desc = "Flea file explorer" })
 
-
-
-
-
-
-
-
-
-
-
-
 vim.keymap.set("n", "<leader>tn", "<cmd>tab split<CR>",
   { desc = "Open current file in new tab" })
 
@@ -57,8 +46,6 @@ vim.keymap.set("n", "<leader>ti", function()
   local root = vim.fs.root(0, ".git") or vim.fn.getcwd()
   vim.cmd.tabedit(vim.fn.fnameescape(root .. "/.gitignore"))
 end, { desc = "Open project .gitignore" })
-
-
 
 local map = vim.keymap.set
 local function bookmark(lhs, relative_path)
