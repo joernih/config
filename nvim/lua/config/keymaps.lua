@@ -63,8 +63,8 @@ bookmark('occ', '.config/opencode/opencode.json')
 bookmark('ocs', '.config/opencode/skills/README.md')
 bookmark('cls', '.claude/settings.json')
 
-bookmark('bs1', 'InitJIH/alias.sh')
-bookmark('bs2', 'InitJIH/functions.sh')
+bookmark('bs1', '.config/alias.sh')
+bookmark('bs2', '.config/functions.sh')
 bookmark('bji', 'InitJIH/README.md')
 bookmark('adh', 'HomepageJIH/_quarto.yml')
 bookmark('ped', 'HomepageJIH/nonpublic/jobb/peda/abcq.qmd')
@@ -93,7 +93,6 @@ bookmark('apa', 'Teaching/OEKA201/OEKA201AssignmentABCDEF/README.md')
 bookmark('apt', 'Teaching/OEKA201/OEKA201SandboxJIH/README.md')
 bookmark('aps', 'Teaching/OEKA201/OEKA201SandboxABC/')
 
-
 local map = vim.keymap.set
 
 -- Project bookmarks ---------------------------------------------------------
@@ -107,8 +106,6 @@ end
 
 bookmark("var", "_variables.yml")
 bookmark("rdm", "README.md")
-
-
 
 -- Quarto --------------------------------------------------------------------
 -- Keep setup in the Quarto plugin configuration if it is already configured there.
