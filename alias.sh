@@ -24,13 +24,13 @@ alias qpb='quarto preview --profile book. & disown'
 alias qpw='quarto preview --profile html . & disown'
 # Other
 # ## General
-alias okindle='brave https://read.amazon.com & disown' 
+alias okindle='brave https://read.amazon.com & disown'
 # Remote access
-alias cmob='nmcli d wifi connect Abc password oledole321' # Mobil
+alias cmob='nmcli d wifi connect Abc password oledole321'        # Mobil
 alias cbol='nmcli d wifi connect Get-4A9A53 password ednmwyyazy' # Harbitzalleen
-alias cedu='nmcli d wifi connect eduroam' # Mobil
+alias cedu='nmcli d wifi connect eduroam'                        # Mobil
 alias cal='cal -y -w -m'
-alias nomachine='/usr/NX/bin/nxplayer & disown' #for the program itself
+alias nomachine='/usr/NX/bin/nxplayer & disown'         #for the program itself
 alias nomachines='/usr/NX/bin/nxclient -admin & disown' #– for the “service” monitor
 # Change shell
 alias chsb='chsh -s /bin/bash'
@@ -69,7 +69,7 @@ alias tnse="tmux new-session -t abc"
 alias tase="tmux attach-session -t abc"
 alias trse="tmux restore-session -t abc"
 
-# Omarchy 
+# Omarchy
 # Produksjon
 alias pnvm="cp -r $HOME/.config/nvim $HOME/InitJIH/config"
 alias poma="cp -r $HOME/.config/omarchy $HOME/InitJIH/omarchy"
@@ -79,7 +79,7 @@ alias omon="nvim $HOME/.config/hypr/monitors.lua"
 # # alias omhy= "cp -r $HOME/.config/hypr $HOME/InitJIH/config/test"
 # # Devlopmen
 # #alias omon="nvim $HOME/InitJIH/README.md"
-# 
+#
 alias aicoi="ssh joernihai@192.168.0.31"
 alias aicox="ssh joernihai@84.211.254.61"
 #alias tmses="tmux new-session -d -s Admin \; new-session -d -s Forsk \; new-session -d -s Kursp \; new-session -d -s Egen"
